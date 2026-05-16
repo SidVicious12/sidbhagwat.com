@@ -1,274 +1,120 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sid Bhagwat</title>
-  <meta name="description" content="Sid Bhagwat — builder of systems, instruments, and tools. Aerospace background. Currently building KDPFlow, 47Hz, and Orbital Metrology.">
-  <meta property="og:title" content="Sid Bhagwat">
-  <meta property="og:description" content="Builder of systems, instruments, and tools. Aerospace background. Currently building KDPFlow, 47Hz, and Orbital Metrology.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sidbhagwat.com">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Sid Bhagwat">
-  <meta name="twitter:description" content="Builder of systems, instruments, and tools. Aerospace background. Currently building KDPFlow, 47Hz, and Orbital Metrology.">
-  <style>
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Sid Bhagwat</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
 
-    :root {
-      --bg: #0a0a0a;
-      --fg: #e0e0e0;
-      --muted: #888;
-      --accent: #7ab;
-      --border: #222;
-      --card-bg: #111;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .container {
-      max-width: 640px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 4rem;
-    }
-
-    /* Header */
-    .header {
-      margin-bottom: 2.5rem;
-    }
-
-    .header h1 {
-      font-size: 1.5rem;
-      font-weight: 600;
-      margin-bottom: 0.3rem;
-      letter-spacing: -0.02em;
-    }
-
-    .header .tagline {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 1rem;
-    }
-
-    .header .links {
-      display: flex;
-      gap: 1rem;
-      font-size: 0.85rem;
-    }
-
-    .header .links a {
-      color: var(--muted);
-      transition: color 0.15s;
-    }
-
-    .header .links a:hover {
-      color: var(--fg);
-      text-decoration: none;
-    }
-
-    /* Sections */
-    section {
-      margin-bottom: 2.5rem;
-    }
-
-    section h2 {
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 1rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.5rem;
-    }
-
-    section p {
-      font-size: 0.95rem;
-      margin-bottom: 1rem;
-      color: var(--fg);
-    }
-
-    /* Projects */
-    .project {
-      margin-bottom: 1.8rem;
-    }
-
-    .project h3 {
-      font-size: 1rem;
-      font-weight: 600;
-      margin-bottom: 0.2rem;
-    }
-
-    .project h3 a {
-      color: var(--fg);
-    }
-
-    .project h3 a:hover {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .project .meta {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-bottom: 0.3rem;
-    }
-
-    .project .desc {
-      font-size: 0.9rem;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    /* Timeline */
-    .timeline {
-      list-style: none;
-    }
-
-    .timeline li {
-      margin-bottom: 1rem;
-      padding-left: 1rem;
-      border-left: 2px solid var(--border);
-    }
-
-    .timeline li .when {
-      font-size: 0.75rem;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .timeline li .what {
-      font-size: 0.9rem;
-      color: var(--fg);
-    }
-
-    .timeline li .where {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    /* Posts */
-    .post {
-      margin-bottom: 1rem;
-    }
-
-    .post .date {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-right: 0.5rem;
-    }
-
-    .post .title {
-      font-size: 0.95rem;
-    }
-
-    /* Footer */
-    .footer {
-      margin-top: 3rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--border);
-      font-size: 0.8rem;
-      color: var(--muted);
-      text-align: center;
-    }
-
-    /* Mobile */
-    @media (max-width: 600px) {
-      .container {
-        padding: 2rem 1rem 3rem;
-      }
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-
-    <header class="header">
-      <h1>Sid Bhagwat</h1>
-      <p class="tagline">Builder of systems, instruments, and tools.</p>
-      <div class="links">
-        <a href="https://github.com/SidVicious12" target="_blank">GitHub</a>
-        <a href="https://x.com/47hz_com" target="_blank">X / Twitter</a>
-        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
-        <a href="mailto:info@47hz.com">Email</a>
+    <div id="dhead" class="container">
+      <div class="row">
+        <div id="dpic">
+          <img src="https://placehold.co/240x240/eee/999?text=SB" class="ppic">
+        </div>
+        <div id="ddesc">
+          <h1>Sid Bhagwat</h1>
+          <h2>I build tools that make complex things simple 🛠️🚀💥</h2>
+          <div id="dico">
+            <a href="https://github.com/SidVicious12"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" class="iico"></a>
+            <a href="https://x.com/sidbhagwat"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" class="iico"></a>
+            <a href="https://linkedin.com/in/sidbhagwat"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" class="iico"></a>
+            <a href="mailto:sid@sidbhagwat.com"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/maildotru.svg" class="iico"></a>
+          </div>
+        </div>
       </div>
-    </header>
+    </div>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>I work in big tech by day and build things on the side. My background is in aerospace — RF, electrical, and dimensional calibration. I'm interested in systems that are precise, reliable, and useful to real people.</p>
-      <p>Right now I'm focused on three projects: a content engine for children's book publishing, a networking events calendar, and a calibration lab for aerospace instruments. I believe in building fast, shipping often, and solving problems that matter.</p>
-    </section>
+    <hr>
 
-    <section id="projects">
-      <h2>Projects</h2>
+    <div id="history" class="container">
 
-      <div class="project">
-        <h3><a href="https://kdpflow.com" target="_blank">KDPFlow</a></h3>
-        <p class="meta">Content engine · Building</p>
-        <p class="desc">AI-powered pipeline for children's picture book publishing. Story generation, illustration, and PDF packaging for KDP. Currently iterating on the story engine and workbench UX.</p>
+      <div class="entry row">
+        <div class="timespan">
+          Now
+        </div>
+        <div class="ico">
+          <div class="entry-dot"></div>
+        </div>
+        <div class="desc">
+          Building side projects, writing, and figuring out what comes next. I work in big tech during the day and build tools at night.
+          <br><br>
+          Active projects:
+          <a href="https://kdpflow.com">KDPFlow</a> — a story engine for children's picture books.
+          <a href="https://47-hz.vercel.app">47Hz</a> — a networking events calendar.
+          <a href="https://oribtal-metrology.vercel.app">Orbital Metrology</a> — a calibration lab in Seattle (launching Q2 2027).
+          <br><br>
+          For all the latest, find me on <a href="https://x.com/sidbhagwat">X/Twitter</a> or <a href="https://github.com/SidVicious12">GitHub</a>.
+        </div>
       </div>
 
-      <div class="project">
-        <h3><a href="https://47-hz.vercel.app" target="_blank">47Hz</a></h3>
-        <p class="meta">Networking events calendar · Live</p>
-        <p class="desc">A curated calendar of tech and networking events. We find the rooms so you don't have to. SEO-first content strategy, admin dashboard, and social distribution.</p>
+      <div class="entry row">
+        <div class="timespan">
+          Before
+        </div>
+        <div class="ico">
+          <div class="entry-dot"></div>
+        </div>
+        <div class="desc">
+          I have a background in aerospace engineering — RF, electrical, and dimensional calibration. I spent years in the world of measurement science, test systems, and precision instruments. That work taught me how to build things that have to be right, not just functional.
+        </div>
       </div>
 
-      <div class="project">
-        <h3><a href="https://orbital-metrology.com" target="_blank">Orbital Metrology</a></h3>
-        <p class="meta">Calibration lab · Launching Q2 2027</p>
-        <p class="desc">ISO 17025 calibration lab in Renton, WA. Electrical, RF, dimensional, force, mass, temperature, pressure, flow, optical, vibration, and magnetic calibration. 24–72 hour turnaround.</p>
+      <div class="entry row">
+        <div class="timespan">
+          Earlier
+        </div>
+        <div class="ico">
+          <div class="entry-dot"></div>
+        </div>
+        <div class="desc">
+          Studied engineering. Got curious about software. Started building things. Never stopped.
+        </div>
       </div>
-    </section>
+    </div>
 
-    <section id="background">
-      <h2>Background</h2>
-      <ul class="timeline">
-        <li>
-          <div class="when">Now</div>
-          <div class="what">Big tech (engineering)</div>
-          <div class="where">Building side projects in parallel</div>
-        </li>
-        <li>
-          <div class="when">Before</div>
-          <div class="what">Aerospace calibration & metrology</div>
-          <div class="where">RF, electrical, dimensional — ISO 17025 environments</div>
-        </li>
-        <li>
-          <div class="when">Earlier</div>
-          <div class="what">Systems engineering</div>
-          <div class="where">Precision instruments, test systems, measurement uncertainty</div>
-        </li>
-      </ul>
-    </section>
+    <div id="bio" class="container">
+      <div class="ctitle">about</div>
+      <div>Sid Bhagwat is an engineer and builder based in Seattle. By day he works in big tech. By night he builds tools — story engines for children's books, calibration business infrastructure, and event calendars. He believes the best projects are the ones that solve real problems for real people.</div>
+    </div>
 
-    <section id="writing">
-      <h2>Writing</h2>
-      <p>Coming soon. I'll write about building side projects, calibration science, and shipping tools under constraints.</p>
-    </section>
+    <div style="background-color: #eee; padding-top: 1px; margin-top: 50px;">
+      <div id="featured-talks" class="container">
+        <div class="ctitle">projects</div>
+        <div class="row">
+          <div class="card">
+            <a href="https://kdpflow.com">
+              <div class="ccimg"><img src="https://placehold.co/400x250/e8f4f8/333?text=KDPFlow"></div>
+            </a>
+            <div class="cdesc">KDPFlow — AI story engine for children's picture books</div>
+          </div>
+          <div class="card">
+            <a href="https://47-hz.vercel.app">
+              <div class="ccimg"><img src="https://placehold.co/400x250/f0f0f0/333?text=47Hz"></div>
+            </a>
+            <div class="cdesc">47Hz — Networking events calendar for builders</div>
+          </div>
+          <div class="card">
+            <a href="https://oribtal-metrology.vercel.app">
+              <div class="ccimg"><img src="https://placehold.co/400x250/f5f0e8/333?text=Orbital+Metrology"></div>
+            </a>
+            <div class="cdesc">Orbital Metrology — ISO 17025 calibration lab (Q2 2027)</div>
+          </div>
+        </div>
+      </div>
+    </div>
 
-    <footer class="footer">
-      <p>&copy; 2026 Sid Bhagwat</p>
-    </footer>
+    <div style="background-color: #eee; padding-top: 1px; margin-top: 0px; padding-bottom: 30px;">
+    <div class="container">
+      <div class="ctitle">writing</div>
+      <div>Coming soon. I'll be writing about building side projects, calibration science, and the intersection of hardware and software.</div>
+    </div>
+    </div>
 
-  </div>
-</body>
+    <div class="container" style="margin-top: 40px; padding-bottom: 40px; color: #999; font-size: 14px;">
+      <a href="https://github.com/SidVicious12/sidbhagwat.com" style="color: #999;">source</a>
+    </div>
+
+  </body>
 </html>
