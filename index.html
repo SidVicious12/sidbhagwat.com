@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sid Bhagwat</title>
+  <meta name="description" content="Sid Bhagwat — engineer, builder. Aerospace background. Building tools that matter.">
+  <meta property="og:title" content="Sid Bhagwat">
+  <meta property="og:description" content="Engineer, builder. Aerospace background. Building tools that matter.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sidbhagwat.com">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #0a0a0a;
+      --fg: #e0e0e0;
+      --fg-muted: #888;
+      --accent: #4fc3f7;
+      --link: #4fc3f7;
+      --link-hover: #81d4fa;
+      --border: #1a1a1a;
+      --card-bg: #111;
+      --card-border: #1e1e1e;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+      font-size: 16px;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 24px 120px;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    a:hover {
+      color: var(--link-hover);
+      text-decoration: underline;
+    }
+
+    /* Header */
+    .header {
+      margin-bottom: 48px;
+    }
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 4px;
+    }
+    .header .tagline {
+      font-size: 1.1rem;
+      color: var(--fg-muted);
+      margin-bottom: 16px;
+    }
+    .social-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .social-links a {
+      font-size: 0.9rem;
+      color: var(--fg-muted);
+    }
+    .social-links a:hover {
+      color: var(--link);
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 48px;
+    }
+    section h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--fg-muted);
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+
+    /* Bio */
+    .bio {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: var(--fg);
+    }
+    .bio p {
+      margin-bottom: 12px;
+    }
+
+    /* Project cards */
+    .project {
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 16px;
+      background: var(--card-bg);
+      transition: border-color 0.2s ease;
+    }
+    .project:hover {
+      border-color: #2a2a2a;
+    }
+    .project-header {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .project-name {
+      font-size: 1.15rem;
+      font-weight: 600;
+    }
+    .project-name a {
+      color: var(--fg);
+    }
+    .project-name a:hover {
+      color: var(--link);
+    }
+    .project-status {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+    .status-active {
+      background: #1a3a2a;
+      color: #66bb6a;
+    }
+    .status-building {
+      background: #3a2a1a;
+      color: #ffa726;
+    }
+    .status-planning {
+      background: #1a2a3a;
+      color: #42a5f5;
+    }
+    .project p {
+      color: var(--fg-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .project-links {
+      margin-top: 12px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .project-links a {
+      font-size: 0.85rem;
+      color: var(--fg-muted);
+      border: 1px solid var(--card-border);
+      padding: 4px 12px;
+      border-radius: 4px;
+      transition: all 0.15s ease;
+    }
+    .project-links a:hover {
+      color: var(--link);
+      border-color: var(--link);
+      text-decoration: none;
+    }
+
+    /* Talks / Writing */
+    .list-item {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .list-item:last-child {
+      border-bottom: none;
+    }
+    .list-item .year {
+      font-size: 0.8rem;
+      color: var(--fg-muted);
+      margin-right: 12px;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--fg-muted);
+      font-size: 0.85rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      body {
+        padding: 40px 16px 80px;
+      }
+      .header h1 {
+        font-size: 1.6rem;
+      }
+      .project {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Sid Bhagwat</h1>
+    <div class="tagline">Engineer, builder. Aerospace background. Building tools that matter.</div>
+    <div class="social-links">
+      <a href="https://github.com/SidVicious12" target="_blank">GitHub</a>
+      <a href="https://x.com/sid_bhagwat" target="_blank">X / Twitter</a>
+      <a href="https://linkedin.com/in/sidbhagwat" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+
+  <!-- Bio -->
+  <section>
+    <h2>About</h2>
+    <div class="bio">
+      <p>I build products at the intersection of engineering and AI. Background in aerospace — RF, electrical, and dimensional calibration. Previously worked across defense and big tech.</p>
+      <p>Now I spend my time building tools: event discovery platforms, AI-powered book generators, and precision calibration businesses. I like things that are useful, well-engineered, and ship fast.</p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section>
+    <h2>Projects</h2>
+
+    <div class="project">
+      <div class="project-header">
+        <span class="project-name"><a href="https://47-hz.vercel.app" target="_blank">47Hz</a></span>
+        <span class="project-status status-active">Live</span>
+      </div>
+      <p>Networking events calendar. Finds the rooms so you don't have to. Curated events for builders, engineers, and founders. SEO-driven content with an admin dashboard.</p>
+      <div class="project-links">
+        <a href="https://47-hz.vercel.app" target="_blank">Site</a>
+        <a href="https://47hz.com" target="_blank">47hz.com</a>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-header">
+        <span class="project-name">KDPFlow</span>
+        <span class="project-status status-building">Building</span>
+      </div>
+      <p>AI-powered children's book generator. From prompt to published PDF — story generation, illustration, and KDP-ready packaging. Multi-model image generation with guided workflow builder.</p>
+    </div>
+
+    <div class="project">
+      <div class="project-header">
+        <span class="project-name"><a href="https://oribtal-metrology.vercel.app" target="_blank">Orbital Metrology</a></span>
+        <span class="project-status status-planning">Launching Q2 2027</span>
+      </div>
+      <p>ISO 17025 calibration lab in Seattle (Renton, WA). Electrical, RF, dimensional, force/torque, mass, temperature, pressure, flow, optical, vibration, and magnetic calibration. 24–72 hour turnaround.</p>
+      <div class="project-links">
+        <a href="https://oribtal-metrology.vercel.app" target="_blank">Site</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Background -->
+  <section>
+    <h2>Background</h2>
+    <div class="list-item">
+      <span class="year">Now</span>
+      Building side projects — 47Hz, KDPFlow, Orbital Metrology
+    </div>
+    <div class="list-item">
+      <span class="year">Before</span>
+      Big tech — software engineering
+    </div>
+    <div class="list-item">
+      <span class="year">Earlier</span>
+      Aerospace — RF, electrical, and dimensional calibration
+    </div>
+  </section>
+
+  <!-- Writing -->
+  <section>
+    <h2>Writing</h2>
+    <div class="list-item">
+      <a href="#">Coming soon</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>Built with patience and too much coffee.</p>
+  </div>
+
+</body>
+</html>
